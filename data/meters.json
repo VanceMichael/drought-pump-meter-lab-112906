@@ -1,0 +1,47 @@
+[
+  {
+    "id": "m-1",
+    "home": "h-17",
+    "station": "well",
+    "number": 33,
+    "cycle": "cycle-a",
+    "at": "2026-12-03T08:00+08:00",
+    "amount": 9000
+  },
+  {
+    "id": "m-2",
+    "home": "h-17",
+    "station": "well",
+    "number": 33,
+    "cycle": "cycle-a",
+    "at": "2026-12-03T11:00+08:00",
+    "amount": 10200
+  },
+  {
+    "id": "m-3",
+    "home": "h-17",
+    "station": "grid",
+    "number": 33,
+    "cycle": "cycle-b",
+    "at": "2026-12-03T11:00+08:00",
+    "amount": 310
+  },
+  {
+    "id": "m-4",
+    "home": "h-17",
+    "station": "grid",
+    "number": 33,
+    "cycle": "cycle-b",
+    "at": "2026-12-03T14:00+08:00",
+    "amount": 840
+  },
+  {
+    "id": "m-5",
+    "home": "h-18",
+    "station": "grid",
+    "number": 33,
+    "cycle": "cycle-a",
+    "at": "2026-12-03T11:00+08:00",
+    "amount": 540
+  }
+]

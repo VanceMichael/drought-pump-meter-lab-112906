@@ -1,0 +1,68 @@
+{
+  "houses": {
+    "description": "户号由村登记，zone 是共同服务区",
+    "fields": {
+      "id": null,
+      "zone": null,
+      "label": null
+    }
+  },
+  "handover": {
+    "description": "接管由双方出据，to 是拟接站，fromAt 按本地账期",
+    "fields": {
+      "id": null,
+      "home": "houses",
+      "old": null,
+      "new": null,
+      "fromAt": null,
+      "approval": null
+    }
+  },
+  "meters": {
+    "description": "stand、编号和装表周期共同确定表，amount 为累计升",
+    "fields": {
+      "id": null,
+      "home": "houses",
+      "station": null,
+      "number": null,
+      "cycle": null,
+      "at": null,
+      "amount": null
+    }
+  },
+  "terms": {
+    "description": "收费及站际约定，costPerUnit 为每百升的分数",
+    "fields": {
+      "id": null,
+      "payer": null,
+      "payee": null,
+      "purpose": null,
+      "costPerUnit": null,
+      "scope": null
+    }
+  },
+  "balance": {
+    "description": "原缴费方的预缴和已支付凭据，transferable 表示可随接管移给接入方",
+    "fields": {
+      "id": null,
+      "home": "houses",
+      "amount": null,
+      "station": null,
+      "kind": null,
+      "transferable": null
+    }
+  },
+  "backup-deliveries": {
+    "description": "两站代供时出站与入站分别计量，未确认的水路不能用于站际结算",
+    "fields": {
+      "id": null,
+      "sender": null,
+      "receiver": null,
+      "zone": null,
+      "from": null,
+      "until": null,
+      "liters": null,
+      "kind": null
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "price-1",
+    "payer": "resident",
+    "payee": "well",
+    "purpose": "household",
+    "costPerUnit": 25,
+    "scope": "west"
+  },
+  {
+    "id": "price-2",
+    "payer": "resident",
+    "payee": "grid",
+    "purpose": "household",
+    "costPerUnit": 21,
+    "scope": "west"
+  },
+  {
+    "id": "price-3",
+    "payer": "grid",
+    "payee": "well",
+    "purpose": "backup",
+    "costPerUnit": 13,
+    "scope": "west"
+  }
+]

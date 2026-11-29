@@ -1,0 +1,18 @@
+[
+  {
+    "id": "handoff-17",
+    "home": "h-17",
+    "old": "well",
+    "new": "grid",
+    "fromAt": "2026-12-03T11:00+08:00",
+    "approval": "both"
+  },
+  {
+    "id": "handoff-18",
+    "home": "h-18",
+    "old": "well",
+    "new": "grid",
+    "fromAt": "2026-12-03T11:00+08:00",
+    "approval": "old-only"
+  }
+]

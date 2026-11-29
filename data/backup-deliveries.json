@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tank-3",
+    "sender": "well",
+    "receiver": "grid",
+    "zone": "west",
+    "from": "11:20",
+    "until": "11:55",
+    "liters": 1700,
+    "kind": "dispatch"
+  },
+  {
+    "id": "tank-4",
+    "sender": "well",
+    "receiver": "grid",
+    "zone": "west",
+    "from": "11:20",
+    "until": "11:55",
+    "liters": 1370,
+    "kind": "received"
+  },
+  {
+    "id": "tank-6",
+    "sender": "well",
+    "receiver": "grid",
+    "zone": "east",
+    "from": "13:00",
+    "until": "13:40",
+    "liters": 700,
+    "kind": "dispatch"
+  }
+]

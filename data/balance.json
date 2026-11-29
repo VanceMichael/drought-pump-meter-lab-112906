@@ -1,0 +1,18 @@
+[
+  {
+    "id": "pay-17",
+    "home": "h-17",
+    "amount": 12000,
+    "station": "well",
+    "kind": "credit",
+    "transferable": true
+  },
+  {
+    "id": "pay-18",
+    "home": "h-18",
+    "amount": 9800,
+    "station": "well",
+    "kind": "payment",
+    "transferable": false
+  }
+]
