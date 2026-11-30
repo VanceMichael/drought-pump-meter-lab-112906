@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node tools/records.mjs",
+    "billing": "node tools/billing.mjs",
     "test": "node --test"
   }
 }
